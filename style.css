@@ -1,0 +1,17 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body{
+    background:rgb(11, 18, 58);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#canvas{
+    background: rgb(20, 105, 118);
+    width: 50%;
+    height: 50%;
+}
